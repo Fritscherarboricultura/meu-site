@@ -428,7 +428,14 @@
       background: #e9eee2;
     }
 
-    .about-image > svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .about-image > img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 75% center;
+    }
 
     .image-caption {
       position: absolute;
@@ -869,37 +876,8 @@
 
     <section class="about" id="sobre">
       <div class="container about-grid">
-        <div class="about-image reveal" role="img" aria-label="Ilustração de cuidado de árvores urbanas em ambiente residencial tropical">
-          <svg viewBox="0 0 1000 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-            <defs>
-              <linearGradient id="urban-sky" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0" stop-color="#dce8d4"></stop>
-                <stop offset="1" stop-color="#f4f1df"></stop>
-              </linearGradient>
-            </defs>
-            <rect width="1000" height="800" fill="url(#urban-sky)"></rect>
-            <circle cx="790" cy="145" r="68" fill="#d7ed9b" opacity=".8"></circle>
-            <path d="M0 575 210 525 385 570 570 520 760 565 1000 515v285H0Z" fill="#c6d5aa"></path>
-            <path d="M650 352 830 238l170 111v292H650Z" fill="#f7f6ef"></path>
-            <path d="m625 360 205-143 205 136-21 27-184-122-184 130Z" fill="#183c2b"></path>
-            <path d="M708 398h72v99h-72zM845 398h85v99h-85z" fill="#b9cfb0"></path>
-            <path d="M790 499h72v142h-72z" fill="#d5c9a9"></path>
-            <path d="M0 683c196-59 363-43 513 5 171 55 326 46 487-13v125H0Z" fill="#a7c957"></path>
-            <path d="M335 690c17-135 35-263 38-382 1-41-6-77-20-111 34 31 52 69 55 115 6 120-7 251-18 378Z" fill="#755a3c"></path>
-            <path d="M365 432c-70-71-126-135-177-211 75 37 135 88 194 155M384 381c63-84 122-154 192-212-36 91-91 166-164 242M374 319c-24-87-33-158-30-238 40 77 57 153 53 239" fill="none" stroke="#755a3c" stroke-width="23" stroke-linecap="round" stroke-linejoin="round"></path>
-            <g fill="#63842a">
-              <circle cx="205" cy="216" r="73"></circle><circle cx="275" cy="142" r="88"></circle>
-              <circle cx="369" cy="108" r="91"></circle><circle cx="462" cy="153" r="86"></circle>
-              <circle cx="526" cy="220" r="79"></circle><circle cx="424" cy="248" r="94"></circle>
-              <circle cx="307" cy="239" r="88"></circle>
-            </g>
-            <g fill="#a7c957" opacity=".9">
-              <circle cx="258" cy="122" r="35"></circle><circle cx="378" cy="73" r="42"></circle>
-              <circle cx="477" cy="138" r="38"></circle><circle cx="326" cy="202" r="43"></circle>
-              <circle cx="460" cy="231" r="40"></circle>
-            </g>
-            <path d="M0 731c175-25 291-18 438 17M548 748c125-24 250-19 452 8" fill="none" stroke="#f7f6ef" stroke-width="8" opacity=".65"></path>
-          </svg>
+        <div class="about-image reveal">
+          <img src="capa-whatsapp.jpg" alt="Arborista trabalhando em uma árvore, com a equipe à direita.">
           <div class="image-caption">
             <strong>Mais cuidado, menos impacto.</strong>
             <span>Manejo responsável em cada etapa.</span>
