@@ -20,14 +20,8 @@
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://fritscherarboricultura.com/capa-whatsapp.jpg">
-
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-SVC7K70993"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-SVC7K70993');
-  </script>
+  <link rel="preload" as="image" href="hero-f5003a71a072-mobile.webp" media="(max-width: 640px)" fetchpriority="high">
+  <link rel="preload" as="image" href="hero-1b0c119d7b06-desktop.webp" media="(min-width: 641px)" fetchpriority="high">
 
   <script type="application/ld+json">
     {
@@ -59,7 +53,9 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"></noscript>
 
   <style>
     :root {
@@ -251,16 +247,38 @@
     .menu-toggle svg { width: 21px; height: 21px; }
 
     .hero {
+      isolation: isolate;
       position: relative;
       display: flex;
       min-height: 760px;
       align-items: center;
       overflow: hidden;
+      background-color: var(--forest);
+      color: var(--white);
+    }
+
+    .hero::after {
+      position: absolute;
+      z-index: -1;
+      inset: 0;
       background:
         linear-gradient(90deg, rgba(10, 34, 23, .86) 0%, rgba(12, 38, 25, .66) 48%, rgba(12, 38, 25, .14) 100%),
-        linear-gradient(0deg, rgba(9, 30, 20, .24), rgba(9, 30, 20, .1)),
-        url("https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=2200&q=85") center 48% / cover;
-      color: var(--white);
+        linear-gradient(0deg, rgba(9, 30, 20, .24), rgba(9, 30, 20, .1));
+      content: "";
+    }
+
+    .hero-media {
+      position: absolute;
+      z-index: -2;
+      inset: 0;
+      display: block;
+    }
+
+    .hero-image {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 48%;
     }
 
     .hero-content {
@@ -307,6 +325,7 @@
 
     .hero-scroll {
       position: absolute;
+      z-index: 1;
       right: max(24px, calc((100vw - var(--container)) / 2));
       bottom: 42px;
       display: flex;
@@ -670,7 +689,8 @@
     @media (max-width: 640px) {
       .container { width: min(100% - 36px, var(--container)); }
       .nav-wrap { min-height: 76px; }
-      .hero { min-height: 720px; background-position: 58% center; }
+      .hero { min-height: 720px; }
+      .hero-image { object-position: 58% center; }
       .hero h1 { font-size: clamp(3rem, 14vw, 4.7rem); }
       .hero-scroll { display: none; }
       .trust-grid { grid-template-columns: 1fr; padding-block: 12px; }
@@ -736,6 +756,11 @@
 
   <main>
     <section class="hero" id="inicio">
+      <picture class="hero-media">
+        <source media="(max-width: 640px)" srcset="hero-f5003a71a072-mobile.webp" type="image/webp">
+        <source srcset="hero-1b0c119d7b06-desktop.webp" type="image/webp">
+        <img class="hero-image" src="hero-1b0c119d7b06-desktop.webp" alt="" width="1600" height="1067" fetchpriority="high" decoding="async">
+      </picture>
       <div class="container">
         <div class="hero-content">
           <span class="eyebrow">Florianópolis e região</span>
@@ -1076,6 +1101,27 @@
     } else {
       revealElements.forEach((element) => element.classList.add("is-visible"));
     }
+  </script>
+  <script>
+    window.addEventListener("load", () => {
+      const loadAnalytics = () => {
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){window.dataLayer.push(arguments);}
+        gtag("js", new Date());
+        gtag("config", "G-SVC7K70993");
+
+        const script = document.createElement("script");
+        script.async = true;
+        script.src = "https://www.googletagmanager.com/gtag/js?id=G-SVC7K70993";
+        document.head.appendChild(script);
+      };
+
+      if ("requestIdleCallback" in window) {
+        window.requestIdleCallback(loadAnalytics, { timeout: 3000 });
+      } else {
+        window.setTimeout(loadAnalytics, 1500);
+      }
+    }, { once: true });
   </script>
 </body>
 </html>
