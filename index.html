@@ -466,9 +466,9 @@
 
     .image-caption {
       position: absolute;
-      right: -24px;
+      left: 16px;
       bottom: 28px;
-      max-width: 235px;
+      max-width: min(235px, calc(100% - 32px));
       padding: 20px 22px;
       border-radius: 18px;
       background: var(--white);
@@ -682,7 +682,6 @@
       .section-heading .section-intro { max-width: 600px; }
       .about-grid { gap: 42px; }
       .about-image { min-height: 440px; }
-      .image-caption { right: -12px; }
       .contact-box { align-items: flex-start; flex-direction: column; }
     }
 
@@ -708,7 +707,7 @@
       .about { padding-block: 0 78px; }
       .about-grid { grid-template-columns: 1fr; }
       .about-image { min-height: 390px; margin-right: 12px; }
-      .image-caption { right: -12px; bottom: 18px; }
+      .image-caption { left: 12px; bottom: 18px; max-width: min(235px, calc(100% - 24px)); }
       .process { padding-block: 78px; }
       .process-grid { grid-template-columns: 1fr; gap: 28px; }
       .contact { padding-block: 78px; }
