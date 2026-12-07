@@ -41,17 +41,14 @@ a:not(.button):hover {
   color: var(--verde-copa);
 }
 
-.button, .redirect-page-button {
-  background-color: var(--ambar);
-  color: var(--carvao);
+.button, .redirect-page-button, .whatsapp-float {
+  background-color: var(--verde-fritscher);
+  color: var(--creme);
 }
 
-.button:hover, .redirect-page-button:hover {
-  background-color: var(--verde-copa);
-  color: var(--carvao);
-}
-
-.whatsapp-float {
+.button:hover, .button:active,
+.redirect-page-button:hover, .redirect-page-button:active,
+.whatsapp-float:hover, .whatsapp-float:active {
   background-color: var(--ambar);
   color: var(--carvao);
 }
