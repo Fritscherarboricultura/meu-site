@@ -1,0 +1,84 @@
+:root {
+  --verde-fritscher: #1B3D24;
+  --verde-copa: #3B7A3E;
+  --ambar: #D9822B;
+  --creme: #F4F0EA;
+  --carvao: #262926;
+  --forest: var(--verde-fritscher);
+  --forest-dark: var(--verde-fritscher);
+  --leaf: var(--verde-copa);
+  --lime: var(--ambar);
+  --amber: var(--ambar);
+  --cream: var(--creme);
+  --white: var(--creme);
+  --ink: var(--carvao);
+  --muted: var(--verde-copa);
+  --line: rgba(27, 61, 36, .14);
+}
+
+body {
+  color: var(--carvao);
+  background-color: var(--creme);
+}
+
+h1, h2, h3 {
+  color: var(--verde-fritscher);
+}
+
+.hero h1, .contact h1, .contact h2, .site-header h1, .site-header h2 {
+  color: var(--creme);
+}
+
+a:not(.button) {
+  color: var(--verde-fritscher);
+}
+
+.brand, .site-footer a:not(.button), .nav-links > a:not(.button) {
+  color: var(--creme);
+}
+
+a:not(.button):hover {
+  color: var(--verde-copa);
+}
+
+.button, .redirect-page-button {
+  background-color: var(--ambar);
+  color: var(--carvao);
+}
+
+.button:hover, .redirect-page-button:hover {
+  background-color: var(--verde-copa);
+  color: var(--carvao);
+}
+
+.whatsapp-float {
+  background-color: var(--ambar);
+  color: var(--carvao);
+}
+
+.process, .faq, .article-section:nth-of-type(even) {
+  background-color: var(--creme);
+}
+
+.service-icon {
+  background-color: var(--verde-copa);
+  color: var(--creme);
+}
+
+.about-image {
+  background-color: var(--creme);
+}
+
+.check-list svg, .step-number, .review-stars {
+  color: var(--verde-copa);
+}
+
+.article-image--planting {
+  max-width: 360px;
+}
+
+@media (max-width: 640px) {
+  .article-image--planting {
+    max-width: 280px;
+  }
+}
