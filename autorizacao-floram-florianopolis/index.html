@@ -326,6 +326,9 @@
     .contact h2 { margin: 17px 0; font-size: clamp(2rem, 4vw, 3.1rem); }
     .contact p { margin-bottom: 0; color: rgba(255,255,255,.78); font-size: 1.05rem; }
     .contact p + p { margin-top: 12px; }
+    .contact p a { color: var(--amber); text-decoration: underline; text-underline-offset: 3px; }
+    .contact p a:hover,
+    .contact p a:focus-visible { color: #FFF4C9; }
     .contact .button {
       flex: 0 0 auto;
       border: 2px solid rgba(247,246,239,.88);
@@ -371,9 +374,21 @@
     .whatsapp-float:hover {
       transform: translateY(-4px) scale(1.04);
       background: var(--amber);
-      color: var(--forest-dark);
+      color: var(--white);
     }
-    .whatsapp-float svg { width: 28px; height: 28px; }
+    .whatsapp-float svg {
+      width: 28px;
+      height: 28px;
+      color: var(--amber);
+      fill: currentColor;
+    }
+    .whatsapp-float svg path { fill: currentColor; }
+    .whatsapp-float:hover svg,
+    .whatsapp-float:focus-visible svg { color: var(--white); }
+    .whatsapp-float:focus-visible {
+      outline: 3px solid var(--amber);
+      outline-offset: 4px;
+    }
 
     a:focus-visible, button:focus-visible {
       outline: 3px solid var(--amber);

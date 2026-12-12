@@ -602,7 +602,9 @@
     .contact h2 { margin: 17px 0; }
     .contact p { max-width: 570px; margin-bottom: 0; color: rgba(255,255,255,.75); }
     .contact .contact-links { margin-top: 16px; }
-    .contact-links a { color: var(--lime); text-decoration: underline; text-underline-offset: 3px; }
+    .contact-links a { color: var(--orange); text-decoration: underline; text-underline-offset: 3px; }
+    .contact-links a:hover,
+    .contact-links a:focus-visible { color: #fff4c9; }
     .contact-actions { flex: 0 0 auto; }
 
     .site-footer {
@@ -643,9 +645,21 @@
     .whatsapp-float:hover {
       transform: translateY(-4px) scale(1.04);
       background: var(--orange);
-      color: var(--forest-dark);
+      color: var(--white);
     }
-    .whatsapp-float svg { width: 28px; height: 28px; }
+    .whatsapp-float svg {
+      width: 28px;
+      height: 28px;
+      color: var(--orange);
+      fill: currentColor;
+    }
+    .whatsapp-float svg path { fill: currentColor; }
+    .whatsapp-float:hover svg,
+    .whatsapp-float:focus-visible svg { color: var(--white); }
+    .whatsapp-float:focus-visible {
+      outline: 3px solid var(--orange);
+      outline-offset: 4px;
+    }
 
     .reveal {
       opacity: 0;
