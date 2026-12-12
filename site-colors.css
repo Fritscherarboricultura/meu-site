@@ -1,13 +1,15 @@
 :root {
   --verde-fritscher: #1B3D24;
   --verde-copa: #3B7A3E;
-  --ambar: #D9822B;
+  --verde-vivo: #75C43E;
+  --ambar: #F28C28;
   --creme: #F4F0EA;
   --carvao: #262926;
   --forest: var(--verde-fritscher);
   --forest-dark: var(--verde-fritscher);
   --leaf: var(--verde-copa);
-  --lime: var(--ambar);
+  --lime: var(--verde-vivo);
+  --orange: var(--ambar);
   --amber: var(--ambar);
   --cream: var(--creme);
   --white: var(--creme);
@@ -41,16 +43,25 @@ a:not(.button):hover {
   color: var(--verde-copa);
 }
 
-.button, .redirect-page-button, .whatsapp-float {
+.button, .redirect-page-button {
   background-color: var(--verde-fritscher);
   color: var(--creme);
 }
 
 .button:hover, .button:active,
-.redirect-page-button:hover, .redirect-page-button:active,
-.whatsapp-float:hover, .whatsapp-float:active {
+.redirect-page-button:hover, .redirect-page-button:active {
   background-color: var(--ambar);
   color: var(--carvao);
+}
+
+.whatsapp-float {
+  background-color: var(--verde-fritscher);
+  color: var(--ambar);
+}
+
+.whatsapp-float:hover, .whatsapp-float:active {
+  background-color: var(--ambar);
+  color: var(--verde-fritscher);
 }
 
 .process, .faq, .article-section:nth-of-type(even) {

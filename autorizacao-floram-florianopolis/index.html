@@ -61,8 +61,9 @@
     :root {
       --forest: #1B3D24;
       --forest-dark: #142D1A;
-      --leaf: #3B7A3E;
-      --amber: #D9822B;
+      --leaf: #75C43E;
+      --amber: #F28C28;
+      --lime: #75C43E;
       --cream: #F4F0EA;
       --white: #fff;
       --ink: #262926;
@@ -110,8 +111,8 @@
       padding: 0 23px;
       border: 0;
       border-radius: 999px;
-      background: var(--amber);
-      color: var(--white);
+      background: var(--leaf);
+      color: var(--cream);
       font-weight: 700;
       text-decoration: none;
       transition: transform .2s ease, background .2s ease, box-shadow .2s ease;
@@ -119,8 +120,8 @@
 
     .button:hover {
       transform: translateY(-2px);
-      background: #BD6E20;
-      box-shadow: 0 10px 24px rgba(217, 130, 43, .22);
+      background: var(--amber);
+      box-shadow: 0 10px 24px rgba(242, 140, 40, .22);
     }
 
     .button svg { width: 19px; height: 19px; }
@@ -161,7 +162,7 @@
       place-items: center;
       border: 1px solid rgba(255,255,255,.35);
       border-radius: 50%;
-      color: var(--amber);
+      color: var(--lime);
     }
 
     .brand-mark svg { width: 23px; height: 23px; }
@@ -241,7 +242,7 @@
       display: inline-flex;
       align-items: center;
       gap: 9px;
-      color: var(--amber);
+      color: var(--lime);
       font-size: .76rem;
       font-weight: 700;
       letter-spacing: .13em;
@@ -251,7 +252,7 @@
     .eyebrow::before {
       width: 23px;
       height: 2px;
-      background: var(--amber);
+      background: var(--lime);
       content: "";
     }
 
@@ -356,13 +357,17 @@
       place-items: center;
       border: 3px solid var(--cream);
       border-radius: 50%;
-      background: #25d366;
-      color: var(--white);
+      background: var(--forest);
+      color: var(--amber);
       box-shadow: 0 8px 25px rgba(0,0,0,.2);
-      transition: transform .2s ease;
+      transition: transform .2s ease, background .2s ease, color .2s ease;
     }
 
-    .whatsapp-float:hover { transform: translateY(-4px) scale(1.04); }
+    .whatsapp-float:hover {
+      transform: translateY(-4px) scale(1.04);
+      background: var(--amber);
+      color: var(--forest-dark);
+    }
     .whatsapp-float svg { width: 28px; height: 28px; }
 
     a:focus-visible, button:focus-visible {
