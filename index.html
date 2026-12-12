@@ -194,6 +194,8 @@
       letter-spacing: -.04em;
     }
 
+    .brand-name { color: #75c43e; }
+
     .brand-mark {
       display: grid;
       width: 39px;
@@ -602,7 +604,9 @@
     .contact h2 { margin: 17px 0; }
     .contact p { max-width: 570px; margin-bottom: 0; color: rgba(255,255,255,.75); }
     .contact .contact-links { margin-top: 16px; }
-    .contact-links a { color: var(--orange); text-decoration: underline; text-underline-offset: 3px; }
+    .contact-links a,
+    .contact-links a:link,
+    .contact-links a:visited { color: var(--orange); text-decoration: underline; text-underline-offset: 3px; }
     .contact-links a:hover,
     .contact-links a:focus-visible { color: #fff4c9; }
     .contact-actions { flex: 0 0 auto; }
@@ -751,7 +755,7 @@
             <path d="M8 21h8"></path>
           </svg>
         </span>
-        <span>FRITSCHER<small>arboricultura</small></span>
+        <span><span class="brand-name">FRITSCHER</span><small>arboricultura</small></span>
       </a>
 
       <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-links">

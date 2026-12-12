@@ -43,6 +43,10 @@ a:not(.button) {
   color: #F7F6EF;
 }
 
+.brand-name {
+  color: #75C43E;
+}
+
 .brand small {
   color: rgba(255, 255, 255, .92);
 }
