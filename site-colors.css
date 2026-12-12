@@ -39,6 +39,19 @@ a:not(.button) {
   color: var(--creme);
 }
 
+.brand {
+  color: #F7F6EF;
+}
+
+.brand small {
+  color: rgba(255, 255, 255, .92);
+}
+
+.brand-mark {
+  color: var(--verde-vivo);
+  border-color: rgba(117, 196, 62, .72);
+}
+
 a:not(.button):hover {
   color: var(--verde-copa);
 }
@@ -62,6 +75,20 @@ a:not(.button):hover {
 .whatsapp-float:hover, .whatsapp-float:active {
   background-color: var(--ambar);
   color: var(--verde-fritscher);
+}
+
+.contact-actions .button {
+  background-color: var(--verde-vivo);
+  color: var(--verde-fritscher);
+  border: 2px solid rgba(247, 246, 239, .88);
+  box-shadow: 0 10px 28px rgba(117, 196, 62, .24);
+}
+
+.contact-actions .button:hover,
+.contact-actions .button:active {
+  background-color: var(--ambar);
+  color: var(--verde-fritscher);
+  border-color: var(--ambar);
 }
 
 .process, .faq, .article-section:nth-of-type(even) {
